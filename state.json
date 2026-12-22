@@ -1,14 +1,5 @@
 {
   "items": {
-    "pt195375029": {
-      "uid": "pt195375029",
-      "title": "アングラーズシステム　ドーナ展示会限定カラー",
-      "price": "513 ¥(税込565 ¥)",
-      "link": "https://www.proshoptomo.com/?pid=195375029",
-      "shop": "Pro Shop Tomo",
-      "extra": "",
-      "prefiltered": true
-    },
     "pt195317200": {
       "uid": "pt195317200",
       "title": "アングラーズシステム　ドーナヒーローズテスターカラー",
@@ -107,7 +98,16 @@
       "shop": "Pro Shop Tomo",
       "extra": "",
       "prefiltered": true
+    },
+    "pt195194441": {
+      "uid": "pt195194441",
+      "title": "ロブルアー　バービーガールＦ限定カラー",
+      "price": "1,440 ¥(税込1,584 ¥)",
+      "link": "https://www.proshoptomo.com/?pid=195194441",
+      "shop": "Pro Shop Tomo",
+      "extra": "",
+      "prefiltered": true
     }
   },
-  "last_check": "2026-12-22T15:06:02.441566+03:00"
+  "last_check": "2026-12-22T15:10:50.390330+03:00"
 }
