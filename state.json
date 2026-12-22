@@ -81,15 +81,6 @@
       "extra": "",
       "prefiltered": true
     },
-    "pt195297260": {
-      "uid": "pt195297260",
-      "title": "ロブルアー　ケーニッヒ　ゾナーＫZ６３−ＭＨ　１０９１カラー",
-      "price": "70,200 ¥(税込77,220 ¥)",
-      "link": "https://www.proshoptomo.com/?pid=195297260",
-      "shop": "Pro Shop Tomo",
-      "extra": "",
-      "prefiltered": true
-    },
     "pt195294700": {
       "uid": "pt195294700",
       "title": "ディスプラウト　イーグルプレイヤー５０スリム/ＧＪ　キャンタカラー",
@@ -107,7 +98,16 @@
       "shop": "Pro Shop Tomo",
       "extra": "",
       "prefiltered": true
+    },
+    "pt195194441": {
+      "uid": "pt195194441",
+      "title": "ロブルアー　バービーガールＦ限定カラー",
+      "price": "1,440 ¥(税込1,584 ¥)",
+      "link": "https://www.proshoptomo.com/?pid=195194441",
+      "shop": "Pro Shop Tomo",
+      "extra": "",
+      "prefiltered": true
     }
   },
-  "last_check": "2026-12-22T10:55:39.401858+03:00"
+  "last_check": "2026-12-22T11:01:18.056190+03:00"
 }
