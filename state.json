@@ -18,15 +18,6 @@
       "extra": "",
       "prefiltered": true
     },
-    "pt195316687": {
-      "uid": "pt195316687",
-      "title": "ラッキークラフト　ワウテスターカラー",
-      "price": "1,260 ¥(税込1,386 ¥)",
-      "link": "https://www.proshoptomo.com/?pid=195316687",
-      "shop": "Pro Shop Tomo",
-      "extra": "",
-      "prefiltered": true
-    },
     "pt195316254": {
       "uid": "pt195316254",
       "title": "ラッキークラフト　フラッシュミノー８０ＳＰヒーローズカラー",
@@ -107,7 +98,16 @@
       "shop": "Pro Shop Tomo",
       "extra": "",
       "prefiltered": true
+    },
+    "pt195294700": {
+      "uid": "pt195294700",
+      "title": "ディスプラウト　イーグルプレイヤー５０スリム/ＧＪ　キャンタカラー",
+      "price": "1,170 ¥(税込1,287 ¥)",
+      "link": "https://www.proshoptomo.com/?pid=195294700",
+      "shop": "Pro Shop Tomo",
+      "extra": "",
+      "prefiltered": true
     }
   },
-  "last_check": "2026-12-23T12:35:38.266447+03:00"
+  "last_check": "2026-12-23T12:40:51.971417+03:00"
 }
