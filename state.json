@@ -45,15 +45,6 @@
       "extra": "",
       "prefiltered": true
     },
-    "pt195314650": {
-      "uid": "pt195314650",
-      "title": "パズデザイン　ミンク５０Ｓ",
-      "price": "1,350 ¥(税込1,485 ¥)",
-      "link": "https://www.proshoptomo.com/?pid=195314650",
-      "shop": "Pro Shop Tomo",
-      "extra": "",
-      "prefiltered": true
-    },
     "pt195300905": {
       "uid": "pt195300905",
       "title": "ハンクル　ザッガー３８Ｆ１ラトリンボーン",
@@ -107,7 +98,16 @@
       "shop": "Pro Shop Tomo",
       "extra": "",
       "prefiltered": true
+    },
+    "pt195203508": {
+      "uid": "pt195203508",
+      "title": "ロデオクラフト　フォーナイン　ゴールドウルフ６０３ＵＬ+",
+      "price": "68,000 ¥(税込74,800 ¥)",
+      "link": "https://www.proshoptomo.com/?pid=195203508",
+      "shop": "Pro Shop Tomo",
+      "extra": "",
+      "prefiltered": true
     }
   },
-  "last_check": "2026-12-25T01:25:37.856495+03:00"
+  "last_check": "2026-12-25T01:31:04.447802+03:00"
 }
