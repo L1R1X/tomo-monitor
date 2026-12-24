@@ -18,15 +18,6 @@
       "extra": "",
       "prefiltered": true
     },
-    "pt195316254": {
-      "uid": "pt195316254",
-      "title": "ラッキークラフト　フラッシュミノー８０ＳＰヒーローズカラー",
-      "price": "1,485 ¥(税込1,634 ¥)",
-      "link": "https://www.proshoptomo.com/?pid=195316254",
-      "shop": "Pro Shop Tomo",
-      "extra": "",
-      "prefiltered": true
-    },
     "pt195315230": {
       "uid": "pt195315230",
       "title": "なぶら家　２０２６年リミテッドカラー",
@@ -107,7 +98,16 @@
       "shop": "Pro Shop Tomo",
       "extra": "",
       "prefiltered": true
+    },
+    "pt195203508": {
+      "uid": "pt195203508",
+      "title": "ロデオクラフト　フォーナイン　ゴールドウルフ６０３ＵＬ+",
+      "price": "68,000 ¥(税込74,800 ¥)",
+      "link": "https://www.proshoptomo.com/?pid=195203508",
+      "shop": "Pro Shop Tomo",
+      "extra": "",
+      "prefiltered": true
     }
   },
-  "last_check": "2026-12-24T09:25:39.702035+03:00"
+  "last_check": "2026-12-24T09:31:08.479465+03:00"
 }
