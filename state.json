@@ -1,14 +1,5 @@
 {
   "items": {
-    "pt195465078": {
-      "uid": "pt195465078",
-      "title": "オフィスユーカリ　ＢＣＲアルミ　１０９１カラー",
-      "price": "495 ¥(税込545 ¥)",
-      "link": "https://www.proshoptomo.com/?pid=195465078",
-      "shop": "Pro Shop Tomo",
-      "extra": "",
-      "prefiltered": true
-    },
     "pt195419362": {
       "uid": "pt195419362",
       "title": "ディスプラウト　26DS ST SF2000SS-P-SLPW",
@@ -107,7 +98,16 @@
       "shop": "Pro Shop Tomo",
       "extra": "",
       "prefiltered": true
+    },
+    "pt195203508": {
+      "uid": "pt195203508",
+      "title": "ロデオクラフト　フォーナイン　ゴールドウルフ６０３ＵＬ+",
+      "price": "68,000 ¥(税込74,800 ¥)",
+      "link": "https://www.proshoptomo.com/?pid=195203508",
+      "shop": "Pro Shop Tomo",
+      "extra": "",
+      "prefiltered": true
     }
   },
-  "last_check": "2026-12-29T18:31:06.054827+03:00"
+  "last_check": "2026-12-29T18:35:41.771130+03:00"
 }
