@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-import os, json, time, urllib.request, urllib.parse
+# -*- coding: utf-8 -*-
+import os, json, time, urllib.request, urllib.parse, re
 from datetime import datetime
 from zoneinfo import ZoneInfo
 import sites
@@ -18,7 +19,7 @@ def save_state(s):
     json.dump(s, open(STATE_FILE,"w",encoding="utf-8"), ensure_ascii=False, indent=2)
 def send_telegram(text):
     if not TELEGRAM_BOT_TOKEN or not TELEGRAM_CHAT_ID:
-        print(text[:700]); return False
+        print(text[:2000]); return False
     ok=False
     for cid in [c.strip() for c in TELEGRAM_CHAT_ID.split(",") if c.strip()]:
         data=urllib.parse.urlencode({"chat_id":cid,"text":text,"parse_mode":"HTML"}).encode()
@@ -29,12 +30,8 @@ def send_telegram(text):
                 print(f"  [TG] -> {cid}: ok")
         except Exception as e: print(f"  [TG] {cid}: {e}")
     return ok
-def get_name(it):
-    return it.get("name") or it.get("title") or "?"
-def get_price(it):
-    p=it.get("price")
-    if p is None: return "—"
-    return str(p)
+def get_name(it): return it.get("name") or it.get("title") or "?"
+def get_price(it): return it.get("price") or "—"
 def main():
     print(f"=== check {datetime.now(MSK).isoformat()} ===")
     state=load_state(); old=state.get("items",{})
@@ -47,29 +44,18 @@ def main():
             for it in items: now[it["uid"]]=it
             print(f"  {name}: naydeno {len(items)} za {time.time()-t0:.1f}s")
         except Exception as e: print(f"  {name} propusk: {e}")
+    # detect new / restock / price
     new=[v for k,v in now.items() if k not in old]
-    # price drop only if both prices are comparable (int or string with digits)
-    price_drop=[]
+    restocked=[]
     for k,v in now.items():
         if k not in old: continue
-        ov=old[k].get("price"); nv=v.get("price")
-        if ov is None or nv is None: continue
-        try:
-            # try numeric comparison if both are int or digit strings
-            if isinstance(ov, int) and isinstance(nv, int) and nv < ov:
-                price_drop.append((old[k], v))
-            elif isinstance(ov, str) and isinstance(nv, str):
-                # extract digits
-                import re
-                mo=re.search(r"[0-9,]+", ov); mn=re.search(r"[0-9,]+", nv)
-                if mo and mn:
-                    ovo=int(mo.group(0).replace(",", "")); nvo=int(mn.group(0).replace(",", ""))
-                    if nvo < ovo:
-                        price_drop.append((old[k], v))
-        except: pass
+        ov=old[k]
+        # extra: "распродано" -> "" means back in stock
+        if ov.get("extra") and not v.get("extra"):
+            restocked.append(v)
     if not old and new:
         print(f"bootstrap {len(new)} - skip telegram, just save")
-        new=[]
+        new=[]; restocked=[]
     if new:
         shop=new[0].get("shop","") if new else ""
         lines=[f"🆕 <b>{shop} — {len(new)} novinok</b>\n"]
@@ -77,13 +63,14 @@ def main():
             lines.append(f"• {get_name(it)}\n  {get_price(it)}  🏬 {it['shop']}\n  {it['link']}\n")
         if len(new)>10: lines.append(f"... i esche {len(new)-10} sht.")
         send_telegram("\n".join(lines))
-    if price_drop:
-        shop=price_drop[0][1].get("shop","") if price_drop else ""
-        lines=[f"📉 <b>{shop} — Snizhenie tseny {len(price_drop)}</b>\n"]
-        for o,n in price_drop[:10]:
-            lines.append(f"• {get_name(n)}\n  {get_price(o)} → {get_price(n)}  🏬 {n['shop']}\n  {n['link']}\n")
+    if restocked:
+        shop=restocked[0].get("shop","") if restocked else ""
+        lines=[f"♻️ <b>{shop} — Snova v nalichii ({len(restocked)})</b>\n"]
+        for it in restocked[:10]:
+            lines.append(f"• {get_name(it)}\n  {get_price(it)}  🏬 {it['shop']}\n  {it['link']}\n")
+        if len(restocked)>10: lines.append(f"... i esche {len(restocked)-10} sht.")
         send_telegram("\n".join(lines))
-    if not new and not price_drop: print("Izmeneniy net")
+    if not new and not restocked: print("Izmeneniy net")
     state["items"]=now; save_state(state)
     print(f"sokhraneno {len(now)}")
 if __name__=="__main__": main()

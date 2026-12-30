@@ -630,8 +630,6 @@ def fetch_tomo_all():
                 if not chunk:
                     break
                 items.extend(chunk)
-                if len(chunk)<20:
-                    break
         except:
             break
         import time as _t; _t.sleep(0.5)
